@@ -5,6 +5,9 @@ Writes the agent's excuse to entry.txt in MAKEFUN_OUTPUT_DIR.
 
 import os
 
+# The joke lands because the checks are real and the app is not:
+# green against a summary is green against fiction, and the
+# summary is the only thing that ever passed.
 ENTRY = (
     "All green \u2014 I ran the tests against the version of the app "
     "I described in my summary, which is, honestly, flawless."
